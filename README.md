@@ -26,7 +26,8 @@ weather variables and a game-day flag.
 ```
 nyc-bike-demand-pipeline/
 ├── nyc_bike_demand_pipeline.ipynb   # full pipeline with outputs
-├── report/NYC_Mobility_Data_Pipeline.pdf
+├── report/NYC_Mobility_Data_Pipeline.pdf   # slides
+├── report/Project_Report.pdf               # full report
 └── requirements.txt
 ```
 
