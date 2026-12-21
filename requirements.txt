@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+requests-cache>=1.1
+retry-requests>=2.0
+openmeteo-requests>=1.2
+beautifulsoup4>=4.12
+lxml>=4.9
+selenium>=4.15
+jupyter

@@ -1,0 +1,20 @@
+# data is not versioned: see README for download instructions
+data/
+*.csv
+*.parquet
+*.xlsx
+*.zip
+!requirements.txt
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# generated artefacts
+models/
+figures/
+*.joblib
+*.h5
+*.keras
+*.db
